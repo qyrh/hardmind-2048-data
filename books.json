@@ -1,0 +1,57 @@
+{
+ "format": "hm-opening-book-index",
+ "catalogVersion": 2,
+ "tag": "books-r2",
+ "updatedAt": "2026-12-22T15:10:00.000Z",
+ "note": "HardMind 开局库多版本目录；所有版本由同一套 OMS（3000 节点/手）生成。",
+ "books": [
+  {
+   "id": "v1",
+   "version": 1,
+   "label": "标准版",
+   "name": "HardMind 开局库 · 标准版",
+   "plies": 20,
+   "count": 64,
+   "bytes": 2366,
+   "file": "opening-book-v1.json",
+   "builtin": true,
+   "desc": "随安装包内置，覆盖前 20 手"
+  },
+  {
+   "id": "v2",
+   "version": 2,
+   "label": "进阶版",
+   "name": "HardMind 开局库 · 进阶版",
+   "plies": 28,
+   "count": 92,
+   "bytes": 3174,
+   "file": "opening-book-v2.json",
+   "builtin": false,
+   "desc": "覆盖前 28 手 + 偏离一手应手"
+  },
+  {
+   "id": "v3",
+   "version": 3,
+   "label": "扩展版",
+   "name": "HardMind 开局库 · 扩展版",
+   "plies": 36,
+   "count": 171,
+   "bytes": 5461,
+   "file": "opening-book-v3.json",
+   "builtin": false,
+   "desc": "覆盖前 36 手 + 偏离一手/两手应手"
+  },
+  {
+   "id": "v4",
+   "version": 4,
+   "label": "旗舰版",
+   "name": "HardMind 开局库 · 旗舰版",
+   "plies": 48,
+   "count": 266,
+   "bytes": 8192,
+   "file": "opening-book-v4.json",
+   "builtin": false,
+   "desc": "覆盖前 48 手，偏离两手应手扩展到第 24 手前"
+  }
+ ]
+}
